@@ -17,7 +17,7 @@ h1{
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
-    gap:45px;
+    gap:60px;
     padding:35px;
 }
 
