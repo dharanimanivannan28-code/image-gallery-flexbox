@@ -6,7 +6,7 @@
     font-family: 'Poppins';
     background-color: antiquewhite;
     color:black;
-    padding: 
+    padding: 50px;
 
 }
 .container{
@@ -15,4 +15,5 @@
     justify-content:center;
     gap:20px;
     padding:50px;
+
 }
